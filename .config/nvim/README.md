@@ -19,13 +19,14 @@ Leader = Space.
 
 ## Completions
 
-| Shortcut        | Description                             |
-| --------------- | --------------------------------------- |
-| Tab             | Accept, go to next placeholder, falback |
-| S-Tab           | Go to previous placeholder, falback     |
-| &lt;C-Space&gt; | Show                                    |
-| J               | Select next / fallback                  |
-| K               | Select prev / fallback                  |
+| Shortcut        | Description                         |
+| --------------- | ----------------------------------- |
+| Tab             | Go to next placeholder, falback     |
+| S-Tab           | Go to previous placeholder, falback |
+| &lt;C-Space&gt; | Show                                |
+| J               | Select next / fallback              |
+| K               | Select prev / fallback              |
+| <C-y>           | Accept suggestion                   |
 
 ## LSP
 
