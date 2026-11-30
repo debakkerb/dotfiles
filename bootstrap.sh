@@ -38,3 +38,5 @@ brew install gopls
 ## Formatters
 brew install prettierd
 brew install stylua
+brew install tree-sitter-cli
+
