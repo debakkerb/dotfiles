@@ -50,3 +50,10 @@ vim.api.nvim_create_autocmd("PackChanged", {
 		end
 	end,
 })
+
+-- Add OpenTofu support
+vim.filetype.add({
+	extension = {
+		tofu = "terraform",
+	},
+})
