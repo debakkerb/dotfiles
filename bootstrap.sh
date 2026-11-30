@@ -34,9 +34,11 @@ config config status.showUntrackedFiles  no
 brew install starship
 brew install go
 brew install gopls
+brew install tree-sitter-cli
+brew install opentofu
+
 
 ## Formatters
 brew install prettierd
 brew install stylua
-brew install tree-sitter-cli
-
+brew install tofu-ls
