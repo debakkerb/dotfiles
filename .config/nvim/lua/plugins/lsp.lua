@@ -3,7 +3,7 @@ vim.pack.add({
 	{ src = "https://github.com/rachartier/tiny-code-action.nvim" },
 })
 
-vim.lsp.enable({ "lua_ls", "gopls", "terraformls" })
+vim.lsp.enable({ "lua_ls", "gopls", "tofu_ls" })
 
 require("tiny-code-action").setup({
 	picker = {
@@ -27,6 +27,10 @@ require("tiny-code-action").setup({
 		},
 	},
 	backend = "delta",
+})
+
+vim.lsp.config("tofu_ls", {
+	filetypes = { "terraform", "terraform-vars" },
 })
 
 vim.keymap.set("n", "<leader>gd", vim.lsp.buf.definition, { desc = "go to definition" })

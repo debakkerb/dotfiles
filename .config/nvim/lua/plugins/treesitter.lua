@@ -9,6 +9,7 @@ local languages = {
 	"go",
 	"gomod",
 	"gosum",
+	"hcl",
 	"lua",
 	"luadoc",
 	"markdown",
@@ -49,11 +50,4 @@ vim.api.nvim_create_autocmd("PackChanged", {
 			vim.cmd("TSUpdate")
 		end
 	end,
-})
-
--- Add OpenTofu support
-vim.filetype.add({
-	extension = {
-		tofu = "terraform",
-	},
 })
