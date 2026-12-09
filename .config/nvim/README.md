@@ -72,6 +72,29 @@ Leader = Space.
 | &lt;C-v&gt;      | Open selected file in vertical split   |
 | &lt;C-t&gt;      | Open file in a new tab                 |
 
+## Markdown Viewer
+
+| Shortcut          | Description                              |
+| ----------------- | ---------------------------------------- |
+| :Markview toggle  | Toggle markdown viewer in buffer         |
+| :Markview Toggle  | Toggle markdown viewer globally          |
+| :Markview disable | Disable markdown preview in local buffer |
+| :Markview Disable | Disable markdown preview globally        |
+
+## Git Diff
+
+| Shortcut  | Description                  |
+| --------- | ---------------------------- |
+| :CodeDiff | Enable/disable CodeDiff view |
+| <leader>b | Toggle explorer              |
+| <leader>e | Focus explorer panel         |
+| ]c        | Jump to next change          |
+| [c        | Jump to previous change      |
+| ]f        | Next file in explorer        |
+| [f        | Next file in explorer        |
+
+Find the entire keymap [here](https://github.com/esmuellert/codediff.nvim).
+
 # Useful Commands
 
 - Check which filetype the current file has (LSP troubleshooting): `:set filetype?`
